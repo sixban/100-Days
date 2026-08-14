@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: burlywood;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+    background-image: url(IMGS/BG.png);
+    background-size: cover;
+    border-radius: 18px;
+   
+}
+
+.profile img{
+    margin: 3rem;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.content{
+    text-align: center;
+    padding: 45px 10px;
+    margin-top: -2rem;
+    font-size: 20px;
+}
+
+.Nickname{
+    margin-top: 8px;
+}
+.icons{
+    margin: 2rem;
+ 
+}
+.buttons{
+    display: flex;
+    margin-top: 2rem;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    
+}
+button:hover{
+    transform: scale(1.05);
+}
+.buttons button{
+    color: aliceblue;
+    border-radius: 12px;
+    background-color: #4d1414;
+    height: 35px;
+    width: 80px;
+}
+#message{
+    color:#4d1414;
+    background-color: aliceblue;
+}
