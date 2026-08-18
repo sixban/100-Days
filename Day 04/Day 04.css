@@ -4,6 +4,34 @@
     box-sizing: border-box;
 }
 body{
-    background-image: url(/IMGS/Background.jfif);
+    background-image: url(IMGS/Background.jfif);
     background-size: cover;
+    color: white;
+}
+.content{
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+}
+section{
+    color: #ffffff;
+    width: 50%;
+    font-size: larger;
+}
+.card{
+    height: 700px;
+    color: #000000;
+    background-color: aliceblue;
+    border-radius: 18px;
+    width: 50%;
+    padding: 20px;
+    
+}
+#Entries{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 5px;
 }
