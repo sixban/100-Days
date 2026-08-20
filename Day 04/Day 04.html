@@ -9,30 +9,37 @@
 <body>
     <div class="content">
         <div class="card">
-            <h4>Send Us a message</h4>
-            <div id="Entries">
-                <input type="text">
-                <input type="text">
-                <input type="text">
+            <h2>Send Us a message</h2>
+            <div class="Entries">
+                <input type="text" placeholder="Name">
+                <input type="text" placeholder="Email">
+                <input type="text" placeholder="Phone">
             </div>
             <p>Prefered method of communication</p>
-            <input type="radio">
-            <input type="radio">
-
-            <div class="message">
-                <input type="text">
+            <div class="methods">
+                <label>
+                   <input type="radio" name="contact" value="Email">
+                   <span>Email</span>
+                </label>
+                <label>
+                   <input type="radio" name="contact" value="phone">
+                   <span>Phone</span>
+                </label>
+                
             </div>
+           <textarea placeholder="message"></textarea>
 
-            <button>Submit</button>
+            <button type="submit">Submit</button>
         </div>
         <section>
             <h2>Contact Us</h2>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                  Sunt adipisci ipsam rem vel omnis debitis 
                 blanditiis ullam voluptate exercitationem perspiciatis?</p>
+            <button id="location">Our Location</button>
         </section>
         
     </div>
-    <script src="/Day 04.js"></script>
+    <script src="Day 04.js"></script>
 </body>
 </html>
